@@ -1,0 +1,6 @@
+@"
+*.exe
+*.o
+.vs/
+.vscode/
+"@ | Out-File -Encoding ascii .gitignore
